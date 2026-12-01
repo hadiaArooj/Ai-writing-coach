@@ -37,7 +37,7 @@ Reply in exactly this format:
         with st.spinner("Checking your writing..."):
             try:
                 response = client.models.generate_content(
-                    model="gemini-3.5-flash-lite"
+                    model="gemini-3.5-flash-lite",
                     contents=prompt
                 )
                 st.markdown(response.text)
